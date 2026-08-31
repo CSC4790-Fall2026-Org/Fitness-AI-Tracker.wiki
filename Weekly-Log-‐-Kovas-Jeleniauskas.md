@@ -1,0 +1,8 @@
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|1| 8/26/26  | talked with potential teammates  | IC  | 10  |
+|1| 8/26/26  | brainstormed ideas and wrote in google doc  | IC | 20 |
+|1| 8/28/26  | researched ideas on nutrition app | IC| 40 |
+|1| 8/31/26  | team meeting and confirmed project on nutrition fitness app | IC| 20 |
+|2| 8/31/26 | sprint 2 planning  | IC  | 10 |
+
