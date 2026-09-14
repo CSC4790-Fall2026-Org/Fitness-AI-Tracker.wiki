@@ -11,3 +11,9 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 2 | 9/4/26 | researched ideas | IC | 20 |
 | 2 | 9/7/26 | started first base version of project | OC | 160 |
+
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 3 | 9/9/26 | Started Release one slideshow | IC | 50 |
+| 3 | 9/11/26 | Worked on slideshow | IC | 50 |
+| 3 | 9/12/26 | Finished Slideshow | OC | 120 |
