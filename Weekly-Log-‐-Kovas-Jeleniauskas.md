@@ -6,3 +6,12 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 8/31/26  | team meeting and confirmed project on nutrition fitness app | IC| 20 |
 |2| 8/31/26 | sprint 2 planning  | IC  | 10 |
 
+
+<!DOCTYPE html>
+Sprint | Date | Task Description | IC / OC | Time Spent (min)
+-- | -- | -- | -- | --
+2 | 9/02/26 | explored ideas and researched APIs | IC | 40
+2 | 9/04/26 | began mock development and connecting back-end to expo go | IC | 35
+
+
+
