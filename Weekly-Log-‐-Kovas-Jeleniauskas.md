@@ -21,3 +21,11 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)
 | 3 | 9/12/26 | finished slideshow | OC | 120 |
 | 3 | 9/13/26 | posted and update wiki with requirements, risks, analysis, competition, etc | OC | 30 |
 
+
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 4 | 9/14/26 | project presentation and demonstration | IC | 10 |
+| 4 | 9/16/26 | completed peer review and evaluation | IC | 35 |
+| 4 | 9/16/26 | completed wiki requirements for release 1 | IC | 15 |
+| 4 | 9/18/26 | coded and debugged in class (got my phone camera app working) | OC | 50 |
+| 4 | 9/19/26 | met with Pat to discuss our next course of action for the project | OC | 20 |
