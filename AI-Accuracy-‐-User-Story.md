@@ -1,0 +1,1 @@
+As an AI engineer, I want the model to receive structured nutrition data instead of guessing, so that summaries stay accurate and low-risk.
