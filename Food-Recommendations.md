@@ -1,0 +1,1 @@
+As a user on a diet, I want suggestions for healthier alternatives when I scan a low-scoring food, so that I can make better choices in the moment.
