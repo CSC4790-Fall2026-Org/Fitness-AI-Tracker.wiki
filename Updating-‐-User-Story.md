@@ -1,0 +1,1 @@
+As a returning user, I want to update my profile as my goals or health status change, so that recommendations stay accurate over time
