@@ -1,0 +1,1 @@
+As a user with allergy concerns, I want the score to reflect a warning or penalty if the food contains an allergen, so that I'm alerted to risk, not just nutrition quality.
