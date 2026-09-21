@@ -17,3 +17,10 @@
 | 3 | 9/9/26 | Started Release one slideshow | IC | 50 |
 | 3 | 9/11/26 | Worked on slideshow | IC | 50 |
 | 3 | 9/12/26 | Finished Slideshow | OC | 120 |
+
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 4 | 9/14/26 | Presented our presentation in class | IC | 15 |
+| 4 | 9/16/26 | Completed peer review assignment in class | IC | 50 |
+| 4 | 9/18/26 | Worked on code in class | IC | 30 |
+| 4 | 9/19/26 | Talked to Kovas outside of class about our next steps | OC | 20 |
