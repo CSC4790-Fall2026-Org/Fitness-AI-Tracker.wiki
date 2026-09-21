@@ -1,0 +1,1 @@
+As a body builder, I want serving size clearly displayed, so that I understand how the numbers relate to what I'll actually eat.
