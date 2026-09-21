@@ -1,0 +1,1 @@
+As a Developer I want to keep people's information safe as they interact with our app and our LLMS so that they can feel confident giving information to us to help tailor the app for their nutrition personalization.
