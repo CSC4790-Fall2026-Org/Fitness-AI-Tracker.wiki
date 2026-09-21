@@ -1,0 +1,1 @@
+As a health-conscious shopper with a dietary restriction, I want to scan a product's barcode and instantly get an AI-generated summary of whether it fits my dietary needs, so that I can make a quick, informed purchase decision without reading the entire nutrition label.
