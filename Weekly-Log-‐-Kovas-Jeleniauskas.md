@@ -29,3 +29,10 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)
 | 4 | 9/16/26 | completed wiki requirements for release 1 | IC | 15 |
 | 4 | 9/18/26 | coded and debugged in class (got my phone camera app working) | OC | 50 |
 | 4 | 9/19/26 | met with Pat to discuss our next course of action for the project | OC | 20 |
+
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 5 | 9/22/26 | database testing and front-end | IC | 40 |
+| 5 | 9/23/26 | profile personalization creation and development that saves to the device | IC | 45 |
+
+
