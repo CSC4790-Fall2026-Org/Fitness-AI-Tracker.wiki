@@ -24,3 +24,9 @@
 | 4 | 9/16/26 | Completed peer review assignment in class | IC | 50 |
 | 4 | 9/18/26 | Worked on code in class | IC | 30 |
 | 4 | 9/19/26 | Talked to Kovas outside of class about our next steps | OC | 20 |
+
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 5 | 9/21/26 | Worked on code in class | IC | 50 |
+| 5 | 9/23/26 | Worked on code in class | IC | 50 |
+| 5 | 9/25/26 | Worked on code in class | IC | 50 |
