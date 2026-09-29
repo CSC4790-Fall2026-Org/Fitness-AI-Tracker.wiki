@@ -32,7 +32,9 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)
 
 | Sprint | Date | Task Description | IC / OC | Time Spent (min) |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 5 | 9/22/26 | database testing and front-end | IC | 40 |
+| 5 | 9/21/26 | database testing and front-end | IC | 40 |
 | 5 | 9/23/26 | profile personalization creation and development that saves to the device | IC | 45 |
+| 5 | 9/25/26 | work on other code and debugging in class | IC | 50
+
 
 
