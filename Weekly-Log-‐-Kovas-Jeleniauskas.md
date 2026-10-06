@@ -36,5 +36,13 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)
 | 5 | 9/23/26 | profile personalization creation and development that saves to the device | IC | 45 |
 | 5 | 9/25/26 | work on other code and debugging in class | IC | 50
 
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 6 | 9/28/26 | AI research on freeLLMAPI | IC | 40 |
+| 6 | 9/30/26 | AI implementation | IC | 40 |
+| 6 | 9/30/26 | AI implementation | OC | 60 |
+| 6 | 10/02/26 | debugged AI and github pushes | IC | 40
+| 6 | 10/03/26 | Demo 2 Release Slides & Marketecture | OC | 25 |
+| 6 | 10/04/26 | Demo 2 video | OC | 10 |
 
 
