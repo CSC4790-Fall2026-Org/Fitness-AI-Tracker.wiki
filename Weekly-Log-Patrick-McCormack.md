@@ -30,3 +30,12 @@
 | 5 | 9/21/26 | Worked on code in class | IC | 50 |
 | 5 | 9/23/26 | Worked on code in class | IC | 50 |
 | 5 | 9/25/26 | Worked on code in class | IC | 50 |
+
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 6 | 9/26/26 | Worked on code for Release 2 | OC | 75 |
+| 6 | 9/28/26 | Worked on code in class | IC | 50 |
+| 6 | 9/30/26 | Worked on code and started Release 2 slideshow | IC | 50 |
+| 6 | 10/1/26 | Worked on Release 2 demo and code | OC | 60 |
+| 6 | 10/2/26 | Worked on Release 2 slideshow and demo in class | IC | 50 |
+| 6 | 10/4/26 | Finished up Release 2 slideshow and demo | OC | 45 |
