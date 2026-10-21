@@ -51,7 +51,8 @@
 **Expected result**: A high nutrition score (approximately 82/100), with a green verdict. The AI should highlight the plant-based protein, unsaturated fats, and minerals that support a vegetarian muscle-building diet. It should recommend unsalted seeds to help manage sodium intake and remind the user to check peanut and tree nut allergen and cross-contact warnings.
 <img width="383" height="810" alt="Screenshot 2026-10-21 at 10 58 12 AM" src="https://github.com/user-attachments/assets/79ce4f70-2983-4e0d-9986-6e42ccc74121" />
 <img width="387" height="821" alt="Screenshot 2026-10-21 at 10 57 59 AM" src="https://github.com/user-attachments/assets/4fad6332-d66f-4179-b41b-f17ac7fb11be" />
-<img width="382" height="824" alt="Screenshot 2026-10-21 at 10 57 11 AM" src="https://github.com/user-attachments/assets/2d2e4770-3874-4995-956c-d7714124075b" />
 <img width="391" height="825" alt="Screenshot 2026-10-21 at 10 57 22 AM" src="https://github.com/user-attachments/assets/5aba7a74-9bd0-4e85-bd9e-e5c2c2fd6c5a" />
-<img width="382" height="810" alt="Screenshot 2026-10-21 at 10 57 46 AM" src="https://github.com/user-attachments/assets/51c7f454-2dbe-4cb0-9355-a7544863e23b" />
 <img width="379" height="853" alt="Screenshot 2026-10-21 at 10 56 52 AM" src="https://github.com/user-attachments/assets/2d3fe513-aaf3-4472-adbe-cf2a185cb783" />
+<img width="382" height="810" alt="Screenshot 2026-10-21 at 10 57 46 AM" src="https://github.com/user-attachments/assets/51c7f454-2dbe-4cb0-9355-a7544863e23b" />
+<img width="382" height="824" alt="Screenshot 2026-10-21 at 10 57 11 AM" src="https://github.com/user-attachments/assets/2d2e4770-3874-4995-956c-d7714124075b" />
+
