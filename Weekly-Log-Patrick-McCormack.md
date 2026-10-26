@@ -39,3 +39,10 @@
 | 6 | 10/1/26 | Worked on Release 2 demo and code | OC | 60 |
 | 6 | 10/2/26 | Worked on Release 2 slideshow and demo in class | IC | 50 |
 | 6 | 10/4/26 | Finished up Release 2 slideshow and demo | OC | 45 |
+
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
+|--------|------|------------------|---------|------------------|
+| 8 | 10/19/26 | Worked on code in class | IC | 50 |
+| 8 | 10/21/26 | Continued working on code and fixing issues | IC | 50 |
+| 8 | 10/23/26 | Worked on code in class and discussed next steps with teammates | IC | 50 |
+| 8 | 10/25/26 | Worked on improving the project and testing features | OC | 60 |
