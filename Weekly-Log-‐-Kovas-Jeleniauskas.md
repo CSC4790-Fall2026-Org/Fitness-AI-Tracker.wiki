@@ -53,5 +53,5 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)
 *FALL BREAK*
 | 8 | 10/21/26 | AI feedback adjustments and additional AI resources utilized on the LLM | IC | 50 |
 | 8 | 10/23/26 | Project Release 2 points recoup | IC | 50 |
-
+| 8 | 10/25/26 | Project and code improvements | OC | 45 |
 
