@@ -1,1 +1,0 @@
-As a fitness nutritonist, I want an explanation of why a food received its score, so that I understand and trust the rating rather than treating it as a black box while also helping my client out with their fitness goals.
