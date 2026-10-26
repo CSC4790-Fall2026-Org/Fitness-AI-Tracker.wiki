@@ -43,6 +43,6 @@
 | Sprint | Date | Task Description | IC / OC | Time Spent (min) |
 |--------|------|------------------|---------|------------------|
 | 8 | 10/19/26 | Worked on code in class | IC | 50 |
-| 8 | 10/21/26 | Continued working on code and fixing issues | IC | 50 |
+| 8 | 10/21/26 | Continued working on code and fixing issues with ai integration | IC | 50 |
 | 8 | 10/23/26 | Worked on code in class and discussed next steps with teammates | IC | 50 |
 | 8 | 10/25/26 | Worked on improving the project and testing features | OC | 60 |
