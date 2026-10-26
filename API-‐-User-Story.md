@@ -1,1 +1,0 @@
-As a developer I want the API to be consistent and provide data for most 'common' things so that users SEE a point in using our app.
