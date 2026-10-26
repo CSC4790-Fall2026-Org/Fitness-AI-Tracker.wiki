@@ -1,1 +1,0 @@
-As a product owner, I want the first release to prove the core scan-to-insight loop, so that we can test user value before investing in advanced features.
