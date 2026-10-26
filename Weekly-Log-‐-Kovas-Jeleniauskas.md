@@ -48,10 +48,10 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)
 
 | Sprint | Date | Task Description | IC / OC | Time Spent (min) |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 7 | 10/05/26 | project presentation, demonstration, and feedback on release 2 | IC | 50 |
-| 7 | 10/07/26 | debugging github errors (not really sure what happened here and took forever to figure it out) | IC | 30 |
+| 8 | 10/05/26 | project presentation, demonstration, and feedback on release 2 | IC | 50 |
+| 8 | 10/07/26 | debugging github errors (not really sure what happened here and took forever to figure it out) | IC | 30 |
 *FALL BREAK*
-| 7 | 10/21/26 | AI feedback adjustments and additional AI resources utilized on the LLM | IC | 50 |
-| 7 | 10/23/26 | Project Release 2 points recoup | IC | 50 |
+| 8 | 10/21/26 | AI feedback adjustments and additional AI resources utilized on the LLM | IC | 50 |
+| 8 | 10/23/26 | Project Release 2 points recoup | IC | 50 |
 
 
