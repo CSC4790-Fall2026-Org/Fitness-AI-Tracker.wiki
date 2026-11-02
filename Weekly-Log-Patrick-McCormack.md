@@ -47,7 +47,7 @@
 | 8 | 10/25/26 | Worked on improving the project and testing features | OC | 60 |
 
 
-| **Sprint** | **Date** | **Task Description** | **IC / OC** | **Time Spent (min)** |
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
 | ---------- | -------- | -------------------- | ----------- | -------------------- |
 | 9 | 10/26/26 | Worked on code in class | IC | 50 |
 | 9 | 10/28/26 | Continued working on code and fixing issues | IC | 50 |
