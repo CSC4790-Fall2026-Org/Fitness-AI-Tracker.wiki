@@ -55,3 +55,13 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)
 | 8 | 10/23/26 | Project Release 2 points recoup | IC | 50 |
 | 8 | 10/25/26 | Project and code improvements | OC | 45 |
 
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+9 | 10/26/26 | AI insight implementation | IC | 50
+9 | 10/28/26 | Debugged AI and working on consistency | IC | 50
+9 | 10/30/26 | Alpha testing and debugging | IC | 50
+9 | 11/1/26 | Continued alpha testing | OC | 60
+
+
+
