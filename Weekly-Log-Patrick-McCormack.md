@@ -53,3 +53,10 @@
 | 9 | 10/28/26 | Continued working on code and fixing issues | IC | 50 |
 | 9 | 10/30/26 | Worked on code in class and testing features | IC | 50 |
 | 9 | 11/1/26 | Continued working on code outside of class | OC | 60 |
+
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
+| ------ | ---- | ---------------- | ------- | ---------------- |
+| 10 | 11/2/26 | Discussed poster requirements and began planning layout | IC | 50 |
+| 10 | 11/4/26 | Worked with team on poster organization and content | IC | 50 |
+| 10 | 11/6/26 | Continued planning poster and discussing presentation details | IC | 50 |
+| 10 | 11/8/26 | Reviewed poster ideas and organized project content | OC | 45 |
