@@ -58,10 +58,14 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)
 
 Sprint | Date | Task Description | IC / OC | Time Spent (min)
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-9 | 10/26/26 | AI insight implementation | IC | 50
-9 | 10/28/26 | Debugged AI and working on consistency | IC | 50
-9 | 10/30/26 | Alpha testing and debugging | IC | 50
-9 | 11/1/26 | Continued alpha testing | OC | 60
+| 9 | 10/26/26 | AI insight implementation | IC | 50
+| 9 | 10/28/26 | Debugged AI and working on consistency | IC | 50
+| 9 | 11/1/26 | Minimal alpha testing | OC | 60
 
+Sprint | Date | Task Description | IC / OC | Time Spent (min)
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 10 | 11/04/26 | Discussed poster requirements and layout and began working on actual content | IC | 50
+| 10 | 11/06/26 | Poster building and minimal AI debugging | IC | 50
+| 10 | 11/08/26 | Some alpha testing as well as reviewing poster ideas/content; discussed with others on inspiration | OC | 40
 
 
