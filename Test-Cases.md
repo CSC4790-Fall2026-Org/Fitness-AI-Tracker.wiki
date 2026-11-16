@@ -60,26 +60,27 @@
 
 ## Release 3 Testing Results
 
-**Testing Date:** November 15, 2026
 
-| Test Scenario | Expected Result | Result |
+
+|Sprint| Test Scenario | Expected Result | Result |
 |---|---|---|
-| Valid barcode scan | Correct food displayed | Pass |
-| Invalid barcode scan | Error message displayed | Fail |
-| Duplicate barcode scan | Prevent duplicate scans | Pass |
-| Nutritional information | Display correct nutritional data | Pass |
-| Missing nutritional data | Handle missing information | Not Tested |
-| AI food analysis | Generate food analysis | Pass |
-| Personalized recommendations | Match user's health profile | Pass |
-| Save food | Food added to Saved Foods | Pass |
-| View saved foods | Display saved food history | Pass |
-| Search saved foods | Find matching foods | Pass |
-| Delete saved food | Remove selected food | Pass |
-| Calorie tracking | Update daily calorie total | Pass |
-| Calorie goal | Update remaining calories | Pass |
-| Health profile | Save profile changes | Pass |
-| Restart app | Saved data remains available | Pass |
-| App navigation | All screens work correctly | Pass |
+|7| App navigation | All screens work correctly | Pass |
+|7| Valid barcode scan | Correct food displayed | Pass |
+|7| Restart app | Saved data remains available | Pass |
+|7| Invalid barcode scan | Error message displayed | Fail |
+|7| Duplicate barcode scan | Prevent duplicate scans | Pass |
+|7| Nutritional information | Display correct nutritional data | Pass |
+|7| Missing nutritional data | Handle missing information | Not Tested |
+|8| AI food analysis | Generate food analysis | Pass |
+|8| Personalized recommendations | Match user's health profile | Pass |
+|8| Save food | Food added to Saved Foods | Pass |
+|8| View saved foods | Display saved food history | Pass |
+|9| Search saved foods | Find matching foods | Pass |
+|9| Delete saved food | Remove selected food | Pass |
+|9| Calorie tracking | Update daily calorie total | Pass |
+|9| Calorie goal | Update remaining calories | Pass |
+|9| Health profile | Save profile changes | Pass |
+
 
 **Summary:** 14 Passed, 1 Failed, 1 Not Tested.
 
