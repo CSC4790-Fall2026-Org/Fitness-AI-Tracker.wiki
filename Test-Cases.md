@@ -56,3 +56,32 @@
 <img width="382" height="810" alt="Screenshot 2026-10-21 at 10 57 46 AM" src="https://github.com/user-attachments/assets/51c7f454-2dbe-4cb0-9355-a7544863e23b" />
 <img width="391" height="825" alt="Screenshot 2026-10-21 at 10 57 22 AM" src="https://github.com/user-attachments/assets/5aba7a74-9bd0-4e85-bd9e-e5c2c2fd6c5a" />
 
+
+
+## Release 3 Testing Results
+
+**Testing Date:** November 15, 2026
+
+| Test Scenario | Expected Result | Result |
+|---|---|---|
+| Valid barcode scan | Correct food displayed | Pass |
+| Invalid barcode scan | Error message displayed | Fail |
+| Duplicate barcode scan | Prevent duplicate scans | Pass |
+| Nutritional information | Display correct nutritional data | Pass |
+| Missing nutritional data | Handle missing information | Not Tested |
+| AI food analysis | Generate food analysis | Pass |
+| Personalized recommendations | Match user's health profile | Pass |
+| Save food | Food added to Saved Foods | Pass |
+| View saved foods | Display saved food history | Pass |
+| Search saved foods | Find matching foods | Pass |
+| Delete saved food | Remove selected food | Pass |
+| Calorie tracking | Update daily calorie total | Pass |
+| Calorie goal | Update remaining calories | Pass |
+| Health profile | Save profile changes | Pass |
+| Restart app | Saved data remains available | Pass |
+| App navigation | All screens work correctly | Pass |
+
+**Summary:** 14 Passed, 1 Failed, 1 Not Tested.
+
+**Known Issue:** Invalid barcode scanning does not display the expected error message.
+
