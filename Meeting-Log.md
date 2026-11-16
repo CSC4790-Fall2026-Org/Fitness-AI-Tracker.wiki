@@ -1,5 +1,3 @@
-# Meeting Log
-
 08/26 -- Patrick and I met to research ideas for the project and determining what to propose (~60min)
 
 08/28 -- Patrick and I met to research against competitors for our idea on Nutrition/Fitness AI tracking, similar ones are Yuka and Food Facts online, and we researched how ours is different from the competitors and how ours is similar (~60min)
