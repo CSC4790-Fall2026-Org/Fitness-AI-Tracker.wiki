@@ -60,3 +60,10 @@
 | 10 | 11/4/26 | Worked with team on poster organization and content | IC | 50 |
 | 10 | 11/6/26 | Continued planning poster and discussing presentation details | IC | 50 |
 | 10 | 11/8/26 | Reviewed poster ideas and organized project content | OC | 45 |
+
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
+| ---------- | -------- | -------------------- | ----------- | -------------------- |
+| 11 | 11/9/26 | Discussed final poster layout and project progress in class | IC | 50 |
+| 11 | 11/11/26 | Worked on final poster and organized screenshots of app features | IC | 50 |
+| 11 | 11/13/26 | Continued working on poster and preparing for Release 3 | IC | 50 |
+| 11 | 11/15/26 | Updated project wiki, organized sprint documentation, and worked on Release 3 materials | OC | 75 |
