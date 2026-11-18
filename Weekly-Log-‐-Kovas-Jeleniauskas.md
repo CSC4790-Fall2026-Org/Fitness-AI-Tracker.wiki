@@ -68,4 +68,11 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)
 | 10 | 11/06/26 | Poster building and minimal AI debugging | IC | 50
 | 10 | 11/08/26 | Some alpha testing as well as reviewing poster ideas/content; discussed with others on inspiration | OC | 40
 
+<!DOCTYPE html>
+Sprint | Date | Task Description | IC / OC | Time Spent (min)
+-- | -- | -- | -- | --
+11 | 11/9/26 | Discussed final poster layout and project | IC | 50
+11 | 11/11/26 | Worked on final poster and organized screenshots of app features | IC | 50
+11 | 11/13/26 | Prepared for Release 3 | IC | 50
+11 | 11/15/26 | Updated project wiki, organized sprint documentation, and worked on Release 3 materials | OC | 45
 
