@@ -67,3 +67,10 @@
 | 11 | 11/11/26 | Worked on final poster and organized screenshots of app features | IC | 50 |
 | 11 | 11/13/26 | Continued working on poster and preparing for Release 3 | IC | 50 |
 | 11 | 11/15/26 | Updated project wiki, organized sprint documentation, and worked on Release 3 materials | OC | 75 |
+
+| Sprint | Date | Task Description | IC / OC | Time Spent (min) |
+|---|---|---|---|---|
+| 12 | 11/16/26 | Presented Release 3 demo | IC | 20 |
+| 12 | 11/19/26 | Reviewed remaining bugs and potential improvements | OC | 25 |
+| 12 | 11/22/26 | Reviewed final project requirements and deliverables | OC | 20 |
+| 12 | 11/23/26 | Planned remaining tasks for the final release | OC | 15 |
