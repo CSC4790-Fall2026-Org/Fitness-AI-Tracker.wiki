@@ -27,3 +27,15 @@
 11/14 -- Had Carter, Nick, and Liam (Kovas's roommates) test the application for approximately 25 minutes each. Testing went well overall, but we identified an issue where regenerating calorie goals sometimes produced different results even when the user's health profile hadn't changed. (~25min per tester)
 
 11/15 -- Completed Release 3 testing of the application's main features, including barcode scanning, AI recommendations, saved foods, calorie tracking, and health profiles. Recorded 14 passing tests, 1 failing test, and 1 test that wasn't completed. Also prepared our Release 3 presentation and draft poster, updated the GitHub Wiki with testing results and the alpha testing report, and documented known bugs that still need to be addressed before the final release. (~120min estimated)
+
+11/16 -- Presented the Release 3 demo in class, showing the improved AI nutritional analysis, calorie tracking, the expanded Saved Foods screen (history, search, delete) and health profiles feeding into AI recommendations. Took notes on questions and feedback from the class. Began final release development and finalized prompt engineering and AI on the backend to bring more consistency.
+
+11/19 -- Went through the known bugs from the Release 3 demo. Listed stability problems, small UI fixes and improvements that realistically could be finished before the final release.
+
+11/22 -- Locked in the final features and requirements for the project and confirmed the remaining deliverables (final release, poster, presentation and retrospective) were good and consistent with the message we are trying to get across.
+
+12/02 -- Rehearsed the lightning talk in preparation for Friday's final release presentation and tabling; no notecards used and sufficient work made.
+
+12/04 -- Final release set up and prep.
+
+12/09 -- Finalized the live demo and complete final release deliverables. Ran a last test of the main features (barcode scanning, AI recommendations, Saved Foods, health profile) to make sure the demo runs smoothly.
