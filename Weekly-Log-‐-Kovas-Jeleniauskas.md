@@ -70,9 +70,17 @@ Sprint | Date | Task Description | IC / OC | Time Spent (min)
 
 <!DOCTYPE html>
 Sprint | Date | Task Description | IC / OC | Time Spent (min)
--- | -- | -- | -- | --
-11 | 11/9/26 | Discussed final poster layout and project | IC | 50
-11 | 11/11/26 | Worked on final poster and organized screenshots of app features | IC | 50
-11 | 11/13/26 | Prepared for Release 3 | IC | 50
-11 | 11/15/26 | Updated project wiki, organized sprint documentation, and worked on Release 3 materials | OC | 45
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 11 | 11/9/26 | Discussed final poster layout and project | IC | 50
+| 11 | 11/11/26 | Worked on final poster and organized screenshots of app features | IC | 50
+| 11 | 11/13/26 | Prepared for Release 3 | IC | 50
+| 11 | 11/15/26 | Updated project wiki, organized sprint documentation, and worked on Release 3 materials | OC | 45
+
+
+Sprint | Date | Task Description | IC / OC | Time Spent (min)
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 12 | 11/16/26 | Presented Release 3 demo | IC | 15
+| 12 | 11/19/26 | Reviewed remaining bugs and potential improvements | OC | 15
+| 12 | 11/22/26 | Finalized project requirements and other deliverables | OC | 30
+| 12 | 11/23/26 | Planned remaining tasks for the final release | OC | 25
 
