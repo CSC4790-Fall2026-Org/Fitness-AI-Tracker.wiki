@@ -5,7 +5,7 @@
 1.2 Final Poster: 
 ![](https://github.com/CSC4790-Fall2026-Org/final-presentation-2026/blob/main/poster/Final%20Fitness%20Ai%20Poster.jpg)
 
-1.3 Lighting Talk: https://github.com/CSC4790-Fall2026-Org/final-presentation-2026/blob/main/lightning-talk/FitnessAi%20Lightning%20Talk.pptx
+1.3 Lightning Talk: https://github.com/CSC4790-Fall2026-Org/final-presentation-2026/blob/main/lightning-talk/FitnessAi%20Lightning%20Talk.pptx
 
 1.4 Project Management: https://github.com/CSC4790-Fall2026-Org/Fitness-AI-Tracker
 
