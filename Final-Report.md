@@ -23,6 +23,7 @@ The fundamental concept of our project remained mostly unchanged throughout the 
 https://github.com/CSC4790-Fall2026-Org/Fitness-AI-Tracker/wiki/Risk-identification-and-mitigation-plans
 
 **5. Design**
+
 5.1 Design Narrative: The application Fitness AI is a React Native app developed using Expo that has five tabs - Home, Scan Food, Saved, AI Insights and Health Profile and controlled by Expo Router. Once the user scans a barcode, the application uses the camera from their phone (expo-camera) to scan the barcode and requests nutritional information from the API of Open Food Facts. This nutrition information is sent with the user's health profile to our AI server written in Node.js/Express. This server processes four types of requests - food analysis, daily calorie and macro goals, daily insights and AI coach chat. All these requests are then forwarded through FreeLLMAPI to free LLM providers (Groq and Gemini) to return a score, an explanation and healthier alternatives as structured JSON back to the app. Health profile, saved foods and daily calorie log are saved locally on the device with AsyncStorage. There have been three changes to the initial design. First, we decided to use free LLM providers instead of the OpenAI model. Next, we introduced a separate backend server to store API keys and forward all AI requests from there. Scan history that used Supabase in Release 2 was switched to local storage of
 
 5.2 Design Diagrams: https://github.com/CSC4790-Fall2026-Org/Fitness-AI-Tracker/wiki/Design-Diagram-Marketecture
