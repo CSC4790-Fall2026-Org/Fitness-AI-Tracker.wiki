@@ -9,7 +9,7 @@
 
 1.4 Project Management: https://github.com/CSC4790-Fall2026-Org/Fitness-AI-Tracker
 
-1.5 Final Demo Video: **STILL NEED**
+1.5 Final Demo Video: https://villanova-my.sharepoint.com/personal/koberm01_villanova_edu/_layouts/15/stream.aspx?id=%2Fpersonal%2Fkoberm01%5Fvillanova%5Fedu%2FDocuments%2F2026%20Senior%20Projects%2FFitness%20AI%2FFinalDemo%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E34b4e19f%2D4844%2D49b6%2Db1ab%2D497298b9dd5e
 
 **2. Requirements**
 2.1 Key User Stories: https://github.com/CSC4790-Fall2026-Org/Fitness-AI-Tracker/wiki/User-Stories
